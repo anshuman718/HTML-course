@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batman</title>
+</head>
+<body>
+    <form action="post">
+       <h1>Form to apply for secret services 007: </h1>
+       <label for="name">Enter your name:</label>
+        <input type="text" name="character name" placeholder="Enter  name" id="name" autofocus>
+        
+        <div>
+        <input type="radio" id="male" name="gender" value="male"><!--The type of button is radio-->
+        <label for="male">Male</label>
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="Female">Female</label><!--If we write the incorrect id in the label then we will have to click inside the circle to select it not only on the text.-->
+        <!--The name of both tags are same which is gender .so we can only select one from them.-->
+        </div>
+<div>
+    <input type="checkbox" id="bruce" name="bruce" value="yes">
+    <label for="bruce">British citizen or not</label><!--We can make a checkbox using type = checkbox-->
+
+
+</div>
+
+<div>
+    <textarea  id ="44" name="advice" rows="10" cols="30">
+        
+    </textarea>
+    <br>
+    <label for="44">Enter your advice here:</label>
+
+    <!--The rows and cols attribute are used to specify the size of the text area.-->
+
+    <!--If we write label above textarea tag it will be displayed on the left side on the webpage and vice -versa-->
+</div>
+
+
+<div>
+    <select name="city">
+        <option value="London">London</option>
+        <option value="New york">New york</option>
+<option value="Stockholm"> Stockholm</option>
+
+
+    </select>
+</div>
+    </form>
+</body>
+</html>

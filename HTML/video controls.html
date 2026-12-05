@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video</title>
+</head>
+<!--We have used javascript to specify that which button will perform which function.-->
+<body>
+    <div style="text-align: center;">
+        <button onclick="playpause()">Play\Pause</button>
+        <button onclick="makebig()">Make big</button>
+        <button onclick="makesmall()">Make small</button>
+        <button onclick="makenormal()">Normal</button>
+        <br>
+        <br>
+
+    <video id="video1" src="file:\\\C:\Users\DELL\Music\Imagine Dragons - Believer (Official Music Video) - YouTube - Google Chrome 2023-07-01 14-15-41.mp4" controls width="500"></video>
+
+
+    <script>
+        var myvideo=
+
+        document.getElementById("video1");
+
+        function playpause() {
+
+            if (myvideo.paused)
+            myvideo.play();
+        else
+        myvideo.pause();
+
+
+        }
+
+        function makebig() {
+            myvideo.width = 1000;
+            myvideo.height = 500;
+
+        }
+
+        function makesmall(){
+
+            myvideo.width = 400;
+        }
+
+        function makenormal(){
+            myvideo.width = 700;
+        }
+    </script>
+</body>
+</html>
