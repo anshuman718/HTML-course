@@ -1,1 +1,1 @@
- alert("This website is not a regular webstite ,but rather it is a sample ")
+ alert("This website is not a regular website ,but rather it is a sample ")
