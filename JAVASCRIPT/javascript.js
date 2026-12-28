@@ -40,4 +40,4 @@ document.write("4-7 = " + (4-7) + "<br>");
 
 document.write("4*3 = ", 4*3,"<br>");
 
-document.write("4/2 = ", 4/2,"<br>");
+document.write("4/2 = ", 4/2,"<br>"); 
