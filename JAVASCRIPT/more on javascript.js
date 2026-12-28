@@ -20,3 +20,5 @@ document.write(string1.indexOf("harry") + "<br>");
  document.write(string1.substring(1,4),"<br>");
 
  document.write(string1.replace("harry","harrythegreat"),"<br>");
+
+ console.log("Whats up fellas! Gangster never call themselves gangsters.They call them wiseguys or goodfellas.SOme great musics from goodfellas are what is life and walking in the sand.")
